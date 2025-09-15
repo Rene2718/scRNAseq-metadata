@@ -11,7 +11,7 @@ This repository contains processed single-cell data with curated metadata fields
 - **3-4**: Internal test
 - **5–8**: Nature Comm 2022  
 - **9–13**: Internal test (IRF4 project)  
-- **11–13**: Internal test (epigenetic project)  
+- **14–16**: Internal test (epigenetic project)  
 
 ### `serum` – Serum treatment  
 - `FBS`: fetal bovine serum  
