@@ -1,0 +1,5 @@
+# Ignore large AnnData objects
+*.h5ad
+
+# Ignore hidden notebook checkpoints
+.ipynb_checkpoints/
