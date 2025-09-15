@@ -3,3 +3,4 @@
 
 # Ignore hidden notebook checkpoints
 .ipynb_checkpoints/
+*.h5
