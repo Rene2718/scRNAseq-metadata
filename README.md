@@ -17,15 +17,17 @@ This repository contains processed single-cell data with curated metadata fields
 - `FBS`: fetal bovine serum  
 - `HS`: human serum replacer  
 
-### `condition` – Basic culture condition  
-- `R`: CD40L, CpG, IL21 (D0–D7/9)  
-- `T`: CD40L, IL21 (D0–D7)  
-- `K`: CD40L, CpG, IL2, IL10, IL15 (D0–D7)  
+### `condition` – Basic cytokines culture condition  
+- `R`: CD40L, CpG, IL21 (D0–D7/9)->IL6, IL15, IFNa (D7/D9-)  
+- `T`: CD40L, IL21 (D0–D7)->IL6, IL15, IFNa (D7-)  
+- `K`: CD40L, CpG, IL2, IL10, IL15 (D0–D7)->IL2, IL10, IL15, IL6 (D7-D10)->IL6, IL15, IFNa (D10-D13)   
 
 ### `Time` – Culture timepoint  
 
 ### `condition_detail` – Fine-grained condition annotation  
-
+conditon(basic cytokines culture condition)_time_serum_editing/drug
+e.g. "R_10_f": R (see condition)_10(day10)_f(FBS) 
+     "R_11_h_ra": R (see condition)_10(day11)_h(HS)_ra(drug)
 ### `sec` – Antibody secretion measurement  
 - `hi`: IgG secretion high  
 - `lo`: IgG secretion low  
